@@ -1,15 +1,7 @@
-import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
+import './styles.css';
 
-export const metadata: Metadata = {
-  title: 'Site',
-  description: 'Welcome to your new site',
-};
-
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="zh-CN">
       <body>{children}</body>

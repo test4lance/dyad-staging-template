@@ -1,33 +1,15 @@
-# dependencies
-/node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
-
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# misc
-.DS_Store
-*.pem
-
-# debug
+# Logs
+node_modules/
 npm-debug.log*
+npm-error.log*
 yarn-debug.log*
 yarn-error.log*
+.pnpm-store/
 
-# env files
-.env
-.env*.local
-
-# typescript
+# Runtime/build outputs
+.next/
+out/
 *.tsbuildinfo
-next-env.d.ts
+
+# System
+.DS_Store

@@ -1,19 +1,14 @@
+name: Approval Request
+about: Use this template to request deployment approval before merging generated staging template changes.
+
 ---
-name: 客户确认上线
-about: 客户在此 issue 表达"我确认这个版本可以上线"
-labels: ["approval-pending"]
----
 
-## 客户确认 checklist
+## 变更目标
 
-- [ ] 视觉设计已确认
-- [ ] 内容结构已确认
-- [ ] 域名已备案（国内站需要）
+- [ ] 站点代码已在本地通过构建验证
+- [ ] 必要配置（如站点 ID、域名）已在对应文件更新
+- [ ] 客户演示内容与安全规范已确认
 
-## 上线流程
+## 备注
 
-运维 Agent 监听本 issue 的 [approved] 标签变更，标上后自动触发上线流程。
-
-## 设计稿对应版本
-
-git tag: v1.0.0（请填）
+请在此补充本次变更的主要差异、影响范围与回归点。
